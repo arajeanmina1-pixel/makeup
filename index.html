@@ -1,0 +1,131 @@
+git push -u origin main<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Makeup Website</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f7f3f9;
+            color: #333;
+        }
+        header {
+            background: #d8b4e2;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            color: white;
+        }
+        nav {
+            background: #e9d5ff;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #5b21b6;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            color: #7e22ce;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #faf5ff;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #e9d5ff;
+        }
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #d8b4e2;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>All About Makeup</h1>
+    </header>
+
+    <nav>
+        <a href="#intro">Introduction</a>
+        <a href="#types">Makeup Types</a>
+        <a href="#tips">Tips</a>
+    </nav>
+
+    <div class="container">
+        <section id="intro" class="section">
+            <h2>What Is Makeup?</h2>
+            <p>
+                Makeup is a form of self-expression, creativity, and confidence. Many people use
+                makeup to enhance their natural features, explore different looks, or simply enjoy
+                the artistic process.
+            </p>
+        </section>
+
+        <section id="types" class="section">
+            <h2>Types of Makeup</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Foundation</h3>
+                    <p>Used to create an even skin tone and base for your makeup look.</p>
+                </div>
+                <div class="card">
+                    <h3>Eyeshadow</h3>
+                    <p>Adds color and depth to the eyes, available in many shades.</p>
+                </div>
+                <div class="card">
+                    <h3>Lipstick</h3>
+                    <p>Gives color to the lips and completes your overall look.</p>
+                </div>
+                <div class="card">
+                    <h3>Blush</h3>
+                    <p>Adds warmth and glow to the cheeks.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tips" class="section">
+            <h2>Simple Makeup Tips</h2>
+            <ul>
+                <li>Always start with clean, moisturized skin.</li>
+                <li>Blend your foundation and eyeshadow well.</li>
+                <li>Choose colors that match your undertone.</li>
+                <li>Practice makes perfect—experiment and have fun!</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Makeup Website</p>
+    </footer>
+</body>
+</html>
